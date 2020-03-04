@@ -1,4 +1,8 @@
-Initial notes for using the external service builder to run FabCar on the sample test network...
+Initial notes for using the external service builder to run FabCar on the sample test network.
+
+See also:
+- [Chaincode as an external service](https://hyperledger-fabric.readthedocs.io/en/release-2.0/cc_service.html)
+- [FabCar external service sample](https://github.com/jt-nti/fabric-samples/tree/external-fabcar/chaincode/fabcar/external)
 
 Org1: `peer lifecycle chaincode install ./org1-fabcar-pkg.tgz`
 
