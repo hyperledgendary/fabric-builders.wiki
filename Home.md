@@ -4,6 +4,7 @@ See also:
 - [Chaincode as an external service](https://hyperledger-fabric.readthedocs.io/en/release-2.0/cc_service.html)
 - [Using the Fabric test network](https://hyperledger-fabric.readthedocs.io/en/release-2.0/test_network.html)
 - [FabCar external service sample](https://github.com/hyperledger/fabric-samples/tree/master/chaincode/fabcar/external)
+- [How to implement Hyperledger Fabric External Chaincodes within a Kubernetes cluster](https://dev.to/vanitas92/how-to-implement-hyperledger-fabric-external-chaincodes-within-a-kubernetes-cluster-34de)
 
 Org1: `peer lifecycle chaincode install ./org1-fabcar-pkg.tgz`
 
